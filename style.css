@@ -1,7 +1,7 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -9,8 +9,7 @@ body {
     background-color: #F5F4F0;
     color: #1B1B1B;
     line-height: 1.6;
-    padding: 20px;
-
+    padding: 40px;
 }
 
 main {
@@ -22,19 +21,18 @@ main {
 
 #introducao {
     padding-bottom: 60px;
-
+    width: 100%;
 }
 
 #introducao p:first-child {
-    color: #E1624F;  /*laranja figma */
+    color: #E1624F; /*laranja figma */
     font-weight: 700;
     font-size: 14px;
     letter-spacing: 1px;
     text-transform: uppercase;
     margin-bottom: 4px;
-
+    width: 100%;
 }
-
 
 #introducao h1 {
     font-size: 36px;
@@ -42,19 +40,22 @@ main {
     margin-bottom: 32px;
 }
 
-#introducao img{
+#introducao img {
     width: 100%;
+    max-width: 100%;
     margin-bottom: 12px;
+    margin: 0 auto;
+    display: block;
 }
 
 #introducao p:last-of-type {
-    font-size: 12px;
+    font-size: 16px; /* Ajustado para texto mais legível */
     color: #333333;
-    max-width: 800px;
+    max-width: 100%;
     margin: 0 auto;
     margin-top: 4px;
-    text-align: center;
-
+    text-align: justify; /* Justificado para alinhar com as imagens */
+    width: 100%; /* Garante que o parágrafo ocupe o mesmo espaço que a imagem */
 }
 
 #destinos {
@@ -68,7 +69,9 @@ main {
     letter-spacing: 1px;
     text-transform: uppercase;
     margin-bottom: 4px;
+    width: 100%;
 }
+
 #destinos h2 {
     font-size: 32px;
     font-weight: 700;
@@ -78,6 +81,111 @@ main {
 #destinos > p:nth-of-type(2) {
     font-size: 16px;
     color: #333333;
-    max-width: 800px;
-    margin-bottom: 32px;
+    max-width: 1000px;
+    margin-bottom: 64px;
+    text-align: justify;
+}
+
+article {
+    margin-bottom: 40px;
+}
+
+article h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    counter-increment: artigo;
+}
+
+article h3::before {
+    content: counter(artigo) ". ";
+    font-weight: 700;
+}
+
+#destinos {
+    counter-reset: artigo;
+}
+
+article p {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 16px;
+    max-width: 1000px;
+    text-align: justify;
+}
+
+article img {
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+ul.bom-para {
+  padding: 0;
+  margin: 0;
+  list-style-position: inside; /* Garante que as bolinhas fiquem dentro da lista */
+  margin-left: 4px; /* Empurra a lista para a direita */
+  width: max-content; /* Faz a lista ocupar apenas o espaço necessário */
+}
+
+ul.bom-para li {
+  font-size: 13px;
+  margin-top: 0px;
+  padding: 6px 12px;
+  width: auto;
+}
+
+
+
+ul.bom-para li .historia {
+    color: #18bae2; /* Azul */
+}
+
+ul.bom-para li .fotografia {
+    color: #0C51A7; /* Azul escuro */
+}
+
+ul.bom-para li .cultura {
+    color: #E5245E; /* Vermelho */
+}
+
+ul.bom-para li .meditacao {
+    color: #9B59B6; /* Roxo */
+}
+
+ul.bom-para li .arquitetura {
+    color: #F39C12; /* Amarelo */
+}
+
+ul.bom-para li .natureza {
+    color: #28A745; /* Verde */
+}
+
+ul.bom-para li .familia {
+    color: #E74C3C; /* Vermelho escuro */
+}
+
+ul.bom-para li .casais {
+    color: #F39C12; /* Laranja */
+}
+
+p.descricao {
+    margin: 40px auto 0 auto;
+}
+
+#introducao p:last-of-type,
+#destinos > p:nth-of-type(2),
+article p {
+    max-width: 100%; /* Faz o texto ocupar o máximo disponível */
+    width: 100%; /* Garante que o texto tenha a mesma largura da imagem */
+    margin: 0 auto; /* Centraliza o texto */
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #F5F4F0;
+    color: #999;
+    font-size: 14px;
 }
